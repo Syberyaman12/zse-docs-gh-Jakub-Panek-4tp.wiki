@@ -14,4 +14,4 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 
 ## wyniki
 
-![image](https://github.com/user-attachments/assets/33d38741-c305-49ef-9c70-dcf514752988)
+![image](https://github.com/user-attachments/assets/408cb0d2-29ed-4c6f-9be9-75950de24de2)
