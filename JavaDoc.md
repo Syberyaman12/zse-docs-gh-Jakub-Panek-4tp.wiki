@@ -4,7 +4,7 @@ Link: https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm
 
 ## instalacja
 
-Link: https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm
+To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 
 ## Użycie
 
